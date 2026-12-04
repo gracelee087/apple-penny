@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Apple Penny: a pixel adventure about money</title>
+<meta name="description" content="Run, glide, collect apples and decide: save, invest or spend? A free browser game that teaches children how money works.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='%23f6b52e' d='M2 0h4v1h1v1h1v4H7v1H6v1H2V7H1V6H0V2h1V1h1z'/></svg>">
+<link href="style.css" rel="stylesheet">
+
+<div id="frame">
+  <canvas id="pixels" width="384" height="216" role="img" aria-label="Penny running through her village"></canvas>
+  <canvas id="letters" width="1440" height="810" aria-hidden="true"></canvas>
+  <div id="hud"><span id="purse"></span><span id="goal"></span></div>
+  <p id="note" role="status"></p>
+</div>
+<div id="pad" hidden>
+  <button value="left">◀</button><button value="right">▶</button><i></i><button value="use">USE</button><button value="jump">JUMP</button>
+</div>
+<dialog id="card"></dialog>
+
+<script src="rules.js"></script><script src="levels.js"></script><script src="art.js"></script><script src="sound.js"></script>
+<script src="play.js"></script><script src="village.js"></script><script src="draw.js"></script>
+</html>
